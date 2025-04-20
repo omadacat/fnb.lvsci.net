@@ -29,8 +29,18 @@ url: "" # the base hostname & protocol for your site, e.g. http://example.com
 #theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-admin
 source: _src
 destination: _dist
+
+jekyll_admin:
+#  hidden_links:
+#    - posts
+#    - pages
+#    - staticfiles
+#    - datafiles
+#    - configuration
+  homepage: "pages"
 
 # Exclude from processing.
 # The following items will not be processed, by default.
