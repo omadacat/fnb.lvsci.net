@@ -22,7 +22,17 @@ a:hover, a:focus { color: #0000ffa3; text-decoration: none; }
 
 .note { background: #fef3c7; padding: 1rem; color: #241d01; border-radius: 4px; }
 
-header { display: flex; flex-wrap: wrap; justify-content: space-between; border-bottom: 2px solid #00000022; align-items: center; background: #065ab5; padding: .5rem 1rem; color: white; margin-bottom: 1rem; }
+header { 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-between; 
+    border-bottom: 2px solid #00000022; 
+    align-items: center; 
+    background: #9206b5; 
+    padding: .5rem 1rem; 
+    color: white; 
+    margin-bottom: 1rem; 
+}
 
 header a.invisible-link { color: inherit; text-decoration: inherit; }
 
