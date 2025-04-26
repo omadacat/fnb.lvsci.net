@@ -18,3 +18,16 @@ permalink: /faq/
 - - Do you want us to provide a full meal or just snacks?
 - - How many people are expected to attend?
 - - Are you able to provide support for us in any of the following ways?
+
+4. Can I start a Food Not Bombs in my community?
+- Yes, you are welcome to start a local Food Not Bombs group. Organize a meeting with your family, friends, classmates and others in the community, and follow the seven steps to starting a Food Not Bombs. Please email us your contact information and schedule of meal and grocery distribution and we will post it on our contact list.
+
+<a href="https://foodnotbombs.net/new_site/seven-steps.php">Seven Steps</a> (foodnotbombs.net)
+
+5. How many practicing chapters of Food Not Bombs are there?
+- The global Food Not Bombs website lists over 500 chapters in the US, but there is reason to believe there are many groups that have not asked to be listed. There are also chapters active in Europe, the Middle East, Africa, the Americas, Asia, and Oceania.
+
+<a href="https://foodnotbombs.net/info/locations/">Locations Map</a> (foodnotbombs.net)
+
+6. How was the first Food Not Bombs founded?
+- Food Not Bombs started after the May 24, 1980 protest to stop the Seabrook Nuclear power station north of Boston in New Hampshire in the United States. The people that started Food Not Bombs share their first full meal outside the Federal Reserve Bank on March 26, 1981 during the stock holders meeting of the Bank of Boston to protest the exploitation of capitalism and investment in the nuclear industry.
