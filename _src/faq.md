@@ -17,7 +17,6 @@ permalink: /faq/
 - - When is the event?
 - - Do you want us to provide a full meal or just snacks?
 - - How many people are expected to attend?
-- - Are you able to provide support for us in any of the following ways?
 
 4. Can I start a Food Not Bombs in my community?
 - Yes, you are welcome to start a local Food Not Bombs group. Organize a meeting with your family, friends, classmates and others in the community, and follow the seven steps to starting a Food Not Bombs. Please email us your contact information and schedule of meal and grocery distribution and we will post it on our contact list.
