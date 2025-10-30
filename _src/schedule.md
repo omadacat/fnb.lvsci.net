@@ -5,8 +5,6 @@ permalink: "/schedule/"
 ---
 
 #### Allentown
-We will not have food on the 31st, because we will be spreading the word about our change in location!<br>
-<br>
 Free farm-fresh and hot food!<br>
 Steven's Park <br>
 Corner of N 6th and Tilghman Street in Allentown<br>
